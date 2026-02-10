@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<meta charset='UTF-8'/><meta content='width=device-width, initial-scale=1, user-scalable=1, minimum-scale=1, maximum-scale=5' name='viewport'/><meta content='IE=edge' http-equiv='X-UA-Compatible'/>
+
+  <link rel="icon" type="image/svg+xml" href="https://feeldreams.github.io/main-icon.png"> 
+  <link rel="apple-touch-icon" href="https://feeldreams.github.io/main-icon.png">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.0.19/dist/sweetalert2.all.min.js"></script>
+  <script src="https://kit.fontawesome.com/4f3ce16e3e.js" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/typeit@8.7.0/dist/index.umd.js"></script><link href="https://feeldreams.github.io/maukahkamu/style.css" rel="stylesheet" type="text/css" />
+  <script src="https://unpkg.com/scrollreveal"></script>
+  
+<head>
+<title>for u biee</title>
+</head>
+<body>
+	
+   <div class="overlay">
+     <!-- Teks Loading --><div class="loading-message">halloo biee<br>tunggu dulu ya..</div>
+   </div>
+   
+   <!-- Ganti Audio di Sini, edit url di dalam src -->
+   <audio src="https://feeldreams.github.io/maukahkamu/seandainya.mp3" id="linkmp3" class="sembunyi"></audio>
+   
+   <!-- Pesan Pertama -->
+   <section class="first">
+       <!-- Background --><div class="wp"><img id="imgsatu" src="https://feeldreams.github.io/maukahkamu/wpsatu.jpg"/></div>
+       <!-- Stiker --><img id="first_stiker" class="stiker fade-in" src="https://feeldreams.github.io/bunga.gif"/>
+       
+       <h1 class="title">web ini buat kamuᴗ͈ˬᴗ͈ </h1>
+       <p class="flip">dibaca yaa</p>
+       <p class="slide-up">aku kangen banget sama kamu biee, aku pengen pas di madiun ini terus komunikasi sama kamuu</p>
+  </section>
+  
+  <!-- Pesan Kedua -->
+  <section>
+      <!-- Background --><div class="wp"><img id="imgdua" src="https://feeldreams.github.io/maukahkamu/wpdua.jpg"/></div>
+      <!-- Stiker --><img class="stiker fade-in" src="https://feeldreams.github.io/pusn.gif"/>
+      
+      <h2 class="title">maafin aku yaa biee</h2>
+      <p class="slide-right">selama ini aku jadi cwo yg ngga becus buat megang closure</p>
+  </section>
+  
+  <!-- Pesan Ketiga dengan Animasi Ngetik -->
+  <section>
+  	<!-- Background --><div class="wp"><img id="imgtiga" src="https://feeldreams.github.io/maukahkamu/wptiga.jpg"/></div>
+      <p id="teksnimasi">aku minta maaf ya…
+bukan karena aku ditegur, tapi karena aku akhirnya benar-benar ngerasa
+betapa beratnya posisi kamu selama ini.
+aku tau yang kamu minta itu sederhana,
+bukan perhatian berlebihan,
+cuma penutup hari biar kamu ngerasa aman.
+dan aku berkali-kali gagal jagain hal itu.
+aku nyesel karena selama ini aku lebih sibuk sama capek dan niatku sendiri,
+sampai lupa kalau di ujung sana ada kamu
+yang nunggu kepastian kecil supaya bisa tenang.
+aku nggak mau bilang janji panjang.
+aku cuma mau jujur: aku belajar, dan aku mau berubah pelan-pelan tapi bener.
+bukan buat nahan kamu,
+tapi buat jadi lebih bertanggung jawab sama perasaanmu.
+kalau hari ini kamu masih capek dan belum bisa ngerasa aman sama aku,
+aku paham.
+tapi aku tetap peduli, dan rasa itu real </p>
+  </section>
+  
+  <!-- Pesan Keempat dengan Pertanyaan -->
+  <section>
+  	<!-- Background --><div class="wp"><img id="imgempat" src="https://feeldreams.github.io/maukahkamu/wpempat.jpg"/></div>
+      <!-- Stiker --><img class="stiker fade-in" src="https://feeldreams.github.io/bunga.gif"/>
+      
+      <h2 class="title">kamu mau kaan trust ke aku lagii??</h2>
+      <p class="bold slide-right">plss mau yaaaᯤ ᯅ ᯤ</p>
+      
+      <div id="Tombol">
+       <a id="By" onClick="fungsipertama()">mau</a>
+       <a id="Bn" onClick="fungsikedua()">gamau</a>
+     </div>
+  </section>
+  
+  <!-- Pesan Akhir, edit di paling bawah di dalam Script -->
+  <section id="iniakhir">
+  	<!-- Background --><div class="wp" id="wpakhir"><img src="https://feeldreams.github.io/maukahkamu/wplima.jpg"/></div>
+      <!-- Stiker --><img id="stikerakhir" class="stiker fade-in" src="https://feeldreams.github.io/g5.gif"/>
+      
+      <img id="stikerakhir2" style="display:none" src="https://feeldreams.github.io/emawh.gif"/>
+      <h1 id="judulakhir"></h1>
+      <p id="kalimatakhir"></p>
+      <p id="palingakhir"></p>
+      <div id="TombolWA">
+        <a onClick="menuju()">bales </a>
+      </div>
+  </section>
+  
+  <div id="initom" class="menu">
+  <a class='tombol' onclick="tes()">
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-down" viewBox="0 0 16 16"> <path fill-rule="evenodd" d="M8 1a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L7.5 13.293V1.5A.5.5 0 0 1 8 1z"/> </svg>
+  </a>
+  </div>
+
+<script>
+// Teks ketika klik tombol Mau
+function fungsipertama(){
+       fungsi=0;tes();
+       teksjudulakhir = "yeaayy mauu yaa";
+       tekskalimatakhir = "makasii sayaang udah trust sama aku lagii";
+}
+
+// Teks ketika klik tombol Gamau
+function fungsikedua(){
+       fungsi=0;tes();
+       teksjudulakhir = "yaahhh kok gamauu siii";
+       tekskalimatakhir = "mau yaa pokonya *maksa dikit hehe";
+}
+
+// Teks Akhir
+teksjudulakhir2 = "dah yaaa, janlup bales chatku hari ini okayy??";
+tekspalingakhir = "sekali lagi aku mau minta maaf bieee sayangkuu";
+  
+// Teks yang akan dikirim ke WhatsApp
+pesanwhatsapp = "iyaa ini aku bales daan";
+
+const body = document.querySelector("body"); initom.style="opacity:0;bottom:0;transition:none"; audio = new Audio('' + linkmp3.src); function berjatuhan() {const heart = document.createElement("div"); heart.className = "fas fa-heart"; heart.style.left = (Math.random() * 90)+"vw"; heart.style.animationDuration = (Math.random()*3)+2+"s"; body.appendChild(heart);} setInterval(function name(params) {var heartArr = document.querySelectorAll(".fa-heart"); if (heartArr.length > 100) {heartArr[0].remove()}},100);
+</script>
+
+<script>
+function menuju(){
+    const nomor = "6285878684771";
+    const pesan = encodeURIComponent(pesanwhatsapp);
+    window.location.href = `whatsapp://send?phone=${nomor}&text=${pesan}`;
+}
+</script>
+
+<script src="https://feeldreams.github.io/maukahkamu/main.js"></script>
+</body>
+</html>
